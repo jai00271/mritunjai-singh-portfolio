@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mritunjai Pratap Singh (Jai) - Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal-primary: #27b392;
+      --teal-dark: #1f9377;
+      --teal-deep: #154238;
+      --teal-pill-bg: #8fd7c5;
+      --teal-pill-text: #12362e;
+      --teal-soft-bg: #edf8f5;
+      --teal-border: #bfe8dd;
+      --text-dark: #1f2933;
+      --text-body: #334155;
+      --text-muted: #64748b;
+      --white: #ffffff;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      width: 210mm;
+      background: var(--white);
+      color: var(--text-body);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.48;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      position: relative;
+      overflow: hidden;
+      background: var(--white);
+      page-break-after: always;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+    }
+
+    /* ============================================================
+       Header Banner (Page 1)
+       ============================================================ */
+    .cv-header {
+      background: linear-gradient(135deg, #29b897 0%, #24a889 100%);
+      color: var(--white);
+      padding: 15px 28px 13px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .header-left {
+      flex: 1;
+    }
+
+    .cv-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 25pt;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      margin-bottom: 4px;
+    }
+
+    .cv-headline {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--teal-deep);
+      letter-spacing: 0.02em;
+      margin-bottom: 9px;
+    }
+
+    .cv-summary {
+      font-size: 9pt;
+      line-height: 1.46;
+      color: rgba(255, 255, 255, 0.96);
+      font-weight: 400;
+    }
+
+    .header-photo {
+      width: 102px;
+      height: 102px;
+      border-radius: 50%;
+      border: 4px solid var(--teal-deep);
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #17362e;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+    }
+
+    .header-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 12%;
+      display: block;
+    }
+
+    /* ============================================================
+       Contact Strip
+       ============================================================ */
+    .contact-bar {
+      background: var(--teal-dark);
+      color: var(--white);
+      padding: 10px 30px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px 14px;
+      font-size: 8.4pt;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--white);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .contact-item svg {
+      width: 12.5px;
+      height: 12.5px;
+      flex-shrink: 0;
+      opacity: 0.95;
+    }
+
+    /* ============================================================
+       Page 2 Compact Header Bar
+       ============================================================ */
+    .page2-header {
+      background: linear-gradient(135deg, #29b897 0%, #1f9377 100%);
+      color: var(--white);
+      padding: 12px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 8.6pt;
+    }
+
+    .page2-header .p2-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 13.5pt;
+      font-weight: 700;
+    }
+
+    .page2-header .p2-meta {
+      opacity: 0.95;
+      font-weight: 500;
+    }
+
+    /* ============================================================
+       Two-Column Body
+       ============================================================ */
+    .cv-body {
+      display: grid;
+      grid-template-columns: 1.42fr 0.98fr;
+      gap: 24px;
+      padding: 14px 28px 10px 28px;
+      flex: 1;
+    }
+
+    .cv-body-p2 {
+      padding: 14px 28px 10px 28px;
+    }
+
+    .col-left, .col-right {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .cv-body-p2 .col-left,
+    .cv-body-p2 .col-right {
+      gap: 11px;
+    }
+
+    /* Section Headings */
+    .section-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 11.4pt;
+      font-weight: 800;
+      color: var(--teal-deep);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding-bottom: 4px;
+      border-bottom: 2.2px solid var(--teal-primary);
+      margin-bottom: 11px;
+      display: inline-block;
+      width: 100%;
+    }
+
+    /* ============================================================
+       Experience Entries
+       ============================================================ */
+    .exp-block {
+      margin-bottom: 10px;
+    }
+
+    .exp-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-role-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+
+    .exp-role {
+      font-size: 10.6pt;
+      font-weight: 800;
+      color: var(--text-dark);
+      line-height: 1.25;
+    }
+
+    .exp-code {
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: var(--teal-deep);
+      background: var(--teal-soft-bg);
+      border: 1px solid var(--teal-border);
+      padding: 1.5px 7px;
+      border-radius: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .exp-company {
+      font-size: 9.6pt;
+      font-weight: 600;
+      color: var(--teal-dark);
+      margin-bottom: 3px;
+    }
+
+    .exp-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 8.2pt;
+      color: var(--text-muted);
+      font-style: italic;
+      margin-bottom: 6px;
+    }
+
+    .exp-promo-badge {
+      font-style: normal;
+      font-size: 7.4pt;
+      font-weight: 700;
+      color: var(--teal-deep);
+      background: var(--teal-pill-bg);
+      padding: 1.5px 8px;
+      border-radius: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .exp-context {
+      font-size: 8.5pt;
+      color: var(--text-muted);
+      font-style: italic;
+      margin-bottom: 8px;
+      line-height: 1.42;
+    }
+
+    .sub-label {
+      font-size: 7.8pt;
+      font-weight: 700;
+      color: var(--teal-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    .bullet-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 12px;
+      margin-bottom: 4.5px;
+      font-size: 8.55pt;
+      line-height: 1.38;
+      color: var(--text-body);
+    }
+
+    .bullet-list.compact li {
+      margin-bottom: 3.6px;
+      font-size: 8.45pt;
+      line-height: 1.35;
+    }
+
+    .bullet-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .bullet-list li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--teal-primary);
+      font-weight: 900;
+      font-size: 10pt;
+      line-height: 1.3;
+    }
+
+    .bullet-list strong {
+      color: var(--text-dark);
+      font-weight: 700;
+    }
+
+    .role-divider {
+      border-top: 1px dashed var(--teal-border);
+      margin: 12px 0 11px 0;
+    }
+
+    /* ============================================================
+       Career Progression Mini-Ladder (Right Column)
+       ============================================================ */
+    .ladder-box {
+      background: var(--teal-soft-bg);
+      border: 1px solid var(--teal-border);
+      border-left: 3.5px solid var(--teal-primary);
+      border-radius: 6px;
+      padding: 10px 11px;
+    }
+
+    .ladder-item {
+      position: relative;
+      padding-left: 14px;
+      padding-bottom: 7px;
+      border-left: 1.5px solid var(--teal-border);
+      margin-left: 4px;
+    }
+
+    .ladder-item:last-child {
+      padding-bottom: 0;
+      border-left-color: transparent;
+    }
+
+    .ladder-item::before {
+      content: '';
+      position: absolute;
+      left: -5.5px;
+      top: 3.5px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 2px solid var(--teal-primary);
+    }
+
+    .ladder-item.current::before {
+      background: var(--teal-primary);
+      box-shadow: 0 0 0 2.5px rgba(39, 179, 146, 0.25);
+    }
+
+    .l-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .l-role {
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.25;
+    }
+
+    .l-year {
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: var(--teal-dark);
+      white-space: nowrap;
+    }
+
+    .l-meta {
+      font-size: 7.9pt;
+      color: var(--text-muted);
+      margin-top: 1px;
+    }
+
+    /* ============================================================
+       Skills Pills (Signature Novoresume Mint-Teal Style)
+       ============================================================ */
+    .skill-group {
+      margin-bottom: 8px;
+    }
+
+    .skill-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-cat {
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: var(--teal-deep);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+
+    .pill-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4.5px;
+    }
+
+    .skill-pill {
+      background: var(--teal-pill-bg);
+      color: var(--teal-pill-text);
+      font-size: 7.85pt;
+      font-weight: 600;
+      padding: 2.8px 7.5px;
+      border-radius: 4px;
+      line-height: 1.24;
+    }
+
+    /* ============================================================
+       Certificates & Awards (Page 2 Right Column)
+       ============================================================ */
+    .cred-item {
+      margin-bottom: 10px;
+    }
+
+    .cred-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .cred-title {
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.28;
+    }
+
+    .cred-sub {
+      font-size: 8pt;
+      font-weight: 600;
+      color: var(--teal-dark);
+      margin-bottom: 2px;
+    }
+
+    .cred-desc {
+      font-size: 8.1pt;
+      color: var(--text-muted);
+      line-height: 1.38;
+    }
+
+    /* ============================================================
+       Education, Languages, Interests
+       ============================================================ */
+    .edu-degree {
+      font-size: 9.6pt;
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+
+    .edu-school {
+      font-size: 9pt;
+      font-weight: 600;
+      color: var(--teal-dark);
+    }
+
+    .edu-meta {
+      font-size: 8.1pt;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .lang-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .lang-name {
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .lang-level {
+      font-size: 8pt;
+      color: var(--teal-dark);
+      font-style: italic;
+    }
+
+    .interest-pill {
+      border: 1.3px solid var(--teal-primary);
+      color: var(--teal-deep);
+      background: var(--white);
+      font-size: 8.2pt;
+      font-weight: 600;
+      padding: 3.5px 10px;
+      border-radius: 4px;
+    }
+
+    /* Footer bar */
+    .page-footer {
+      padding: 7px 30px 10px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.7pt;
+      color: var(--text-muted);
+      border-top: 1px solid #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================ PAGE 1 ============================ -->
+  <div class="page">
+    <!-- Emerald-Teal Header Banner -->
+    <header class="cv-header">
+      <div class="header-left">
+        <h1 class="cv-name">Mritunjai Pratap Singh (Jai)</h1>
+        <div class="cv-headline">Engineering Manager &nbsp;|&nbsp; Architecture Team Lead &nbsp;|&nbsp; .NET &amp; Distributed Systems</div>
+        <p class="cv-summary">
+          Engineering Manager with <strong>15+ years</strong> in software engineering, specialising in ASP.NET Core / C# backend &amp; distributed systems, team leadership, and enterprise GenAI adoption. Leads an engineering squad of 6 and serves as Architecture Team Lead for Koch's i360 data platform, created an enterprise-scaled AI adoption programme (85% participation), and won Koch's Operation Automate 2026 competition. Certified Machine Learning Engineer (IISc).
+        </p>
+      </div>
+      <div class="header-photo">
+        <img src="assets/images/profile.jpg" alt="Mritunjai Pratap Singh (Jai)">
+      </div>
+    </header>
+
+    <!-- Contact Bar -->
+    <div class="contact-bar">
+      <a class="contact-item" href="mailto:jai00271@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>jai00271@gmail.com</span>
+      </a>
+      <a class="contact-item" href="tel:+918970995611">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>+91 8970995611</span>
+      </a>
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Bengaluru, India</span>
+      </div>
+      <a class="contact-item" href="https://www.linkedin.com/in/mpsinghdonet8yexp/">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45c-.88 0-1.6.72-1.6 1.6s.72 1.6 1.6 1.6 1.6-.72 1.6-1.6-.72-1.6-1.6-1.6Z"/></svg>
+        <span>linkedin.com/in/mpsinghdonet8yexp</span>
+      </a>
+      <a class="contact-item" href="https://github.com/jai00271">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+        <span>github.com/jai00271</span>
+      </a>
+      <a class="contact-item" href="https://jai00271.github.io/mritunjai-singh-portfolio/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span>jai00271.github.io/mritunjai-singh-portfolio</span>
+      </a>
+    </div>
+
+    <!-- Page 1 Two-Column Content: Airy, Readable Executive Overview -->
+    <div class="cv-body">
+      <!-- LEFT COLUMN: Current Role (Koch 01A) with generous breathing room -->
+      <div class="col-left">
+        <section>
+          <h2 class="section-title">Work Experience</h2>
+
+          <!-- Role 01A: Koch Engineering Manager & Architecture Team Lead -->
+          <div class="exp-block">
+            <div class="exp-role-row">
+              <div class="exp-role">Engineering Manager &amp; Architecture Team Lead – i360</div>
+              <span class="exp-code">01A</span>
+            </div>
+            <div class="exp-company">Koch Global Services, Bengaluru &nbsp;(Tenure: 07/2019 – Present)</div>
+            <div class="exp-meta-row">
+              <span>2022 – Present &nbsp;•&nbsp; Political &amp; Commercial Data Platform</span>
+              <span class="exp-promo-badge">Promoted Internally</span>
+            </div>
+            <p class="exp-context">
+              Koch is one of the largest private companies in the US; work applies Market-Based Management (MBM®). Promoted from FSM Team Lead to lead i360 engineering, platform architecture governance, and enterprise GenAI adoption.
+            </p>
+            <div class="sub-label">Key Impact &amp; Leadership</div>
+            <ul class="bullet-list">
+              <li><strong>Player-Coach Engineering Management:</strong> Lead a team of <strong>6 engineers</strong> (technical direction, 1:1 coaching, career growth, US–India stakeholder alignment); maintained a <strong>95% on-time delivery rate</strong> and improved sprint velocity by <strong>15%</strong>.</li>
+              <li><strong>Architecture Team Lead (i360):</strong> Owns architecture functional leadership for the i360 platform—driving release and branch governance, code review standards, deployment governance, and cross-team ownership decisions.</li>
+              <li><strong>Functional Lead – Censai Product (Feb–May 2026):</strong> Stepped in after a sudden leadership change to establish decision rights and escalation paths, authoring the product charter and transition plan with business and US engineering leadership.</li>
+              <li><strong>Enterprise GenAI Adoption (AI Ignite):</strong> Created and ran a 21-day org-wide AI adoption programme with <strong>174 of 205 colleagues (85%)</strong> participating; adopted on Koch's enterprise Generative AI site, featured on the Cognitive Leap AI Hub, and scaled across Koch teams. Nominated <strong>KT Change Champion Lead for IT Business Teams (2026)</strong>.</li>
+              <li><strong>Operation Automate 2026 Winner (Problem Statement 2):</strong> Designed <strong>TRACE</strong>, an AI-assisted root-cause architecture correlating logs, alerts, deployments, config changes, and tickets into one incident timeline with ranked hypotheses for human approval; presented at the Operation Automate Tech Expo.</li>
+              <li><strong>API Cost-Spike Root-Cause &amp; Caching Fix:</strong> Diagnosed the root cause of a sharp third-party API cost spike following a deployment, architected server-side and frontend caching to resolve it, and briefed executive leadership.</li>
+              <li><strong>i360 Election Platform (50+ Microservices):</strong> Built election dashboards and campaign tagging on ASP.NET MVC, RabbitMQ, and 50+ microservices enabling fast search and export across <strong>35M+ records</strong>; led the team through the <strong>2024 and 2026 US election cycles</strong> (including night-shift support), ran an India–US election KT programme, and delivered an MCP / AI-assisted dev session to Koch AI Champions.</li>
+              <li><strong>Redis Toll-Free Message Throttler:</strong> Architected a Redis-based toll-free throttler enforcing strict carrier rate limits by delaying burst traffic without dropping messages.</li>
+              <li><strong>Hiring &amp; Team Building:</strong> Closed <strong>3 roles</strong> (2 Mexico backfills and a new mobile role) after <strong>30+ interviews</strong> and <strong>100+ CVs screened</strong>.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN: Career Progression + Core Skills -->
+      <div class="col-right">
+        <!-- Career Progression Ladder -->
+        <section>
+          <h2 class="section-title">Career Progression</h2>
+          <div class="ladder-box">
+            <div class="ladder-item current">
+              <div class="l-top">
+                <span class="l-role">Engineering Manager &amp; Arch. Lead</span>
+                <span class="l-year">2022 – Present</span>
+              </div>
+              <div class="l-meta">Koch (i360) • Team of 6, Org Architecture &amp; AI</div>
+            </div>
+            <div class="ladder-item">
+              <div class="l-top">
+                <span class="l-role">Team Lead – FSM (Integrations)</span>
+                <span class="l-year">2019 – 2022</span>
+              </div>
+              <div class="l-meta">Koch • 2 Devs + 1 BA, Infor FSM Integrations</div>
+            </div>
+            <div class="ladder-item">
+              <div class="l-top">
+                <span class="l-role">Team Lead – IAM / DAIS (Dev)</span>
+                <span class="l-year">2015 – 2019</span>
+              </div>
+              <div class="l-meta">Dell Technologies • Software Dev Lead, 90M+ Users</div>
+            </div>
+            <div class="ladder-item">
+              <div class="l-top">
+                <span class="l-role">Senior Software Engineer</span>
+                <span class="l-year">2011 – 2015</span>
+              </div>
+              <div class="l-meta">Odessa Technologies • IC, Core Platform</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Core Skills -->
+        <section>
+          <h2 class="section-title">Core Skills</h2>
+
+          <div class="skill-group">
+            <div class="skill-cat">GenAI, AI Agents &amp; Machine Learning</div>
+            <div class="pill-wrap">
+              <span class="skill-pill">GenAI Adoption</span>
+              <span class="skill-pill">Custom AI Agents &amp; MCP</span>
+              <span class="skill-pill">Claude</span>
+              <span class="skill-pill">Cursor</span>
+              <span class="skill-pill">GitHub Copilot</span>
+              <span class="skill-pill">Microsoft M365 Copilot</span>
+              <span class="skill-pill">Machine Learning (IISc)</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-cat">Leadership &amp; Governance</div>
+            <div class="pill-wrap">
+              <span class="skill-pill">People Management (Team of 6)</span>
+              <span class="skill-pill">Hiring &amp; Team Building</span>
+              <span class="skill-pill">Mentoring &amp; Career Growth</span>
+              <span class="skill-pill">US–India Stakeholders</span>
+              <span class="skill-pill">Agile Delivery</span>
+              <span class="skill-pill">MBM®</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-cat">Architecture &amp; Distributed Systems</div>
+            <div class="pill-wrap">
+              <span class="skill-pill">Microservices (50+)</span>
+              <span class="skill-pill">Event-Driven Design</span>
+              <span class="skill-pill">Release &amp; Branch Governance</span>
+              <span class="skill-pill">Code Review Standards</span>
+              <span class="skill-pill">System Design</span>
+              <span class="skill-pill">IAM (SAML / OAuth)</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-cat">Backend, Data &amp; Frontend</div>
+            <div class="pill-wrap">
+              <span class="skill-pill">C#</span>
+              <span class="skill-pill">ASP.NET Core</span>
+              <span class="skill-pill">.NET</span>
+              <span class="skill-pill">REST APIs</span>
+              <span class="skill-pill">RabbitMQ</span>
+              <span class="skill-pill">Redis</span>
+              <span class="skill-pill">PostgreSQL</span>
+              <span class="skill-pill">SQL Server / Azure SQL</span>
+              <span class="skill-pill">Angular</span>
+              <span class="skill-pill">React</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-cat">Cloud, DevOps &amp; Observability</div>
+            <div class="pill-wrap">
+              <span class="skill-pill">AWS</span>
+              <span class="skill-pill">Azure</span>
+              <span class="skill-pill">Git / TFS / GitLab</span>
+              <span class="skill-pill">TeamCity / Octopus</span>
+              <span class="skill-pill">Harness</span>
+              <span class="skill-pill">Datadog &amp; Splunk</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>Mritunjai Pratap Singh (Jai) — Engineering Manager &amp; Architecture Team Lead</span>
+      <span>Page 1 of 2</span>
+    </footer>
+  </div>
+
+  <!-- ============================ PAGE 2 ============================ -->
+  <div class="page">
+    <!-- Compact Continuation Header -->
+    <header class="page2-header">
+      <div class="p2-name">Mritunjai Pratap Singh (Jai)</div>
+      <div class="p2-meta">Engineering Manager | Architecture Team Lead &nbsp;•&nbsp; jai00271@gmail.com &nbsp;•&nbsp; +91 8970995611</div>
+    </header>
+
+    <div class="cv-body cv-body-p2">
+      <!-- LEFT COLUMN: Koch FSM (01B), Dell (02), Odessa (03), Education -->
+      <div class="col-left">
+        <section>
+          <h2 class="section-title">Work Experience (Continued)</h2>
+
+          <!-- Role 01B: Koch Team Lead FSM -->
+          <div class="exp-block">
+            <div class="exp-role-row">
+              <div class="exp-role">Team Lead – Financial Services Management (FSM)</div>
+              <span class="exp-code">01B</span>
+            </div>
+            <div class="exp-company">Koch Global Services, Bengaluru</div>
+            <div class="exp-meta-row">
+              <span>07/2019 – 2022 &nbsp;•&nbsp; Accounting Technology &amp; Integrations</span>
+              <span class="exp-promo-badge">Integrations Lead</span>
+            </div>
+            <p class="exp-context">
+              Prior role at Koch before promotion to Engineering Manager (i360), focused on enterprise accounting integrations and client-facing technical delivery.
+            </p>
+            <ul class="bullet-list compact">
+              <li><strong>Cross-Functional Integration Team:</strong> Led a 3-member squad (<strong>2 developers + 1 business analyst</strong>), bridging business stakeholders and engineering for accounting integrations.</li>
+              <li><strong>Client Requirements &amp; Infor FSM Integration:</strong> Partnered directly with internal clients across Koch operating entities to gather requirements and deliver end-to-end integrations with centralized <strong>Infor FSM</strong> software.</li>
+              <li><strong>Platform Adoption &amp; Migration:</strong> Guided global Koch operating entities through adopting and migrating onto the centralized Infor accounting platform.</li>
+              <li><strong>ServiceNow–Infor Automation:</strong> Automated ServiceNow–Infor accounting integration via REST APIs, cutting manual data entry by <strong>80%</strong> and turnaround time by <strong>40%</strong> (<em>Koch Automation Award 2021</em>).</li>
+            </ul>
+          </div>
+
+          <div class="role-divider"></div>
+
+          <!-- Role 02: Dell Technologies -->
+          <div class="exp-block">
+            <div class="exp-role-row">
+              <div class="exp-role">Team Lead – Identity &amp; Access Management (DAIS)</div>
+              <span class="exp-code">02</span>
+            </div>
+            <div class="exp-company">Dell Technologies, Bengaluru</div>
+            <div class="exp-meta-row">
+              <span>08/2015 – 06/2019 &nbsp;•&nbsp; Dell Access-Management &amp; Identity Services</span>
+              <span class="exp-promo-badge">Software Dev Lead</span>
+            </div>
+            <p class="exp-context">
+              Led software development and identity engineering on DAIS securing customer-facing portals, enterprise partners, and Dell Web Account (DWA) at global e-commerce scale.
+            </p>
+            <ul class="bullet-list compact">
+              <li><strong>90M+ Users Secured:</strong> Integrated <strong>SAML 2.0, OAuth 2.0, and Basic Auth</strong> across <strong>70+ applications</strong>, securing access for over 90 million users on Dell Web Account.</li>
+              <li><strong>Zero-Downtime Feature Flagging:</strong> Built a feature-flag-based authentication control for live toggling in production without service restarts, reducing deployment rollbacks by <strong>30%</strong>.</li>
+              <li><strong>Distributed Redis Caching:</strong> Added Redis caching to a reusable ASP.NET package, cutting API response times by up to <strong>60% under peak load</strong>.</li>
+              <li><strong>Full SDLC &amp; Rollout Governance:</strong> Owned technical analysis &amp; documentation (FSD, BRD, SRS) and led sanity testing and risk analysis for production rollouts. Awarded <em>Dell Bronze Award (2018)</em>.</li>
+            </ul>
+          </div>
+
+          <div class="role-divider"></div>
+
+          <!-- Role 03: Odessa Technologies -->
+          <div class="exp-block">
+            <div class="exp-role-row">
+              <div class="exp-role">Senior Software Engineer</div>
+              <span class="exp-code">03</span>
+            </div>
+            <div class="exp-company">Odessa Technologies, Bengaluru</div>
+            <div class="exp-meta-row">
+              <span>06/2011 – 02/2015 &nbsp;•&nbsp; Asset Finance &amp; Leasing Software</span>
+              <span class="exp-promo-badge">Core Platform IC</span>
+            </div>
+            <ul class="bullet-list compact">
+              <li><strong>2x Database Performance Speedup:</strong> Rewrote legacy SQL logic for HNB Bank's tax module, doubling query performance and reducing peak-load processing time (<em>HNB Award 2012</em>).</li>
+              <li><strong>Framework Architecture Pilot:</strong> Partnered with the core architecture team to pilot a modernized Microsoft framework, adopted across multiple business units within <strong>6 months</strong>.</li>
+              <li><strong>Rapid Prototyping:</strong> Built scalable rapid prototype web applications using <strong>ASP.NET MVC</strong> and <strong>Web Forms</strong> under Agile delivery.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section>
+          <h2 class="section-title">Education</h2>
+          <div class="edu-degree">Bachelor of Technology (B.Tech) – Computer Science</div>
+          <div class="edu-school">Sri Venkateshwara College of Engineering (SVCE), Bengaluru</div>
+          <div class="edu-meta">2007 – 2011 &nbsp;•&nbsp; Bengaluru, India</div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN: Certifications, Awards, Languages, Interests -->
+      <div class="col-right">
+        <!-- Certifications -->
+        <section>
+          <h2 class="section-title">Certifications</h2>
+          <div class="cred-item">
+            <div class="cred-title">Certified Machine Learning Engineer</div>
+            <div class="cred-sub">Indian Institute of Science (IISc), Bengaluru</div>
+            <div class="cred-desc">Advanced ML certification covering supervised/unsupervised modeling, neural networks, and AI pipelines.</div>
+          </div>
+          <div class="cred-item">
+            <div class="cred-title">Data Structures &amp; Algorithms Mastery</div>
+            <div class="cred-sub">Scaler Academy (by InterviewBit) • 2021 – 2023</div>
+            <div class="cred-desc">Two-year mastery in algorithmic problem solving, dynamic programming, and system optimization.</div>
+          </div>
+          <div class="cred-item">
+            <div class="cred-title">Gold Medalist in Problem Solving</div>
+            <div class="cred-sub">HackerRank • 2020</div>
+            <div class="cred-desc">Recognized for advanced algorithmic proficiency and strong computer science foundations.</div>
+          </div>
+        </section>
+
+        <!-- Awards -->
+        <section>
+          <h2 class="section-title">Awards &amp; Recognition</h2>
+
+          <div class="cred-item">
+            <div class="cred-title">Operation Automate Ideas Competition Winner (2026)</div>
+            <div class="cred-sub">Koch Global Services • Problem Statement 2</div>
+            <div class="cred-desc">Won with TRACE, an AI-assisted root-cause incident architecture correlating logs, alerts, deployments, config changes &amp; tickets; presented at the Operation Automate Tech Expo.</div>
+          </div>
+
+          <div class="cred-item">
+            <div class="cred-title">TechFiesta Hackathon Jury Award (2025)</div>
+            <div class="cred-sub">Koch Global Services</div>
+            <div class="cred-desc">Built People Pulse in React to give executive leaders real-time, data-driven workforce insights.</div>
+          </div>
+
+          <div class="cred-item">
+            <div class="cred-title">Koch Automation Award (2021)</div>
+            <div class="cred-sub">Koch Global Services</div>
+            <div class="cred-desc">Automated ServiceNow–Infor accounting integration via REST APIs (-80% manual entry, -40% turnaround).</div>
+          </div>
+
+          <div class="cred-item">
+            <div class="cred-title">Dell Bronze Award (2018)</div>
+            <div class="cred-sub">Dell Technologies</div>
+            <div class="cred-desc">Recognized for identity stability and authentication architecture across 70+ apps (90M+ users).</div>
+          </div>
+
+          <div class="cred-item">
+            <div class="cred-title">HNB Award (2012)</div>
+            <div class="cred-sub">Odessa Technologies</div>
+            <div class="cred-desc">Recognized for rewriting HNB Bank's tax calculation SQL logic and doubling query performance.</div>
+          </div>
+        </section>
+
+        <!-- Languages -->
+        <section>
+          <h2 class="section-title">Languages</h2>
+          <div class="lang-grid">
+            <div>
+              <div class="lang-name">English</div>
+              <div class="lang-level">Full Professional Proficiency</div>
+            </div>
+            <div>
+              <div class="lang-name">Hindi</div>
+              <div class="lang-level">Full Professional Proficiency</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Interests -->
+        <section>
+          <h2 class="section-title">Interests</h2>
+          <div class="pill-wrap">
+            <span class="interest-pill">Badminton</span>
+            <span class="interest-pill">Technology Reading</span>
+            <span class="interest-pill">Engineering &amp; Leadership Podcasts</span>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>Portfolio: https://jai00271.github.io/mritunjai-singh-portfolio/</span>
+      <span>Page 2 of 2</span>
+    </footer>
+  </div>
+
+</body>
+</html>

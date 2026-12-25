@@ -328,23 +328,15 @@ function initRecruiterActions() {
     });
   }
 
-  // Print / Save as PDF
+  // Close mobile menu when downloading PDF CV
   const mobilePrintBtn = document.getElementById('mobilePrintBtn');
-  if (printResumeBtn) {
-    printResumeBtn.addEventListener('click', (e) => {
-      e.preventDefault();
-      window.print();
-    });
-  }
   if (mobilePrintBtn) {
-    mobilePrintBtn.addEventListener('click', (e) => {
-      e.preventDefault();
+    mobilePrintBtn.addEventListener('click', () => {
       const navMenu = document.getElementById('navMenu');
       const mobileToggle = document.getElementById('mobileToggle');
       if (navMenu) navMenu.classList.remove('active');
       if (mobileToggle) mobileToggle.setAttribute('aria-expanded', 'false');
       document.body.classList.remove('menu-open');
-      window.print();
     });
   }
 
@@ -369,7 +361,7 @@ CAREER PROGRESSION (15+ YEARS):
 • 06/2011 – 02/2015 | Senior Software Engineer @ Odessa Technologies
 
 KEY CAREER HIGHLIGHTS:
-• People & Architecture Leadership: Player-coach EM for 6 engineers (95% on-time delivery, +15% velocity); named Architecture Team Lead for i360 (Dec 2026); Functional Lead for Censai (Feb–May 2026)
+• People & Architecture Leadership: Player-coach EM for 6 engineers (95% on-time delivery, +15% velocity); Architecture Team Lead for i360; Functional Lead for Censai (Feb–May 2026)
 • Enterprise AI Adoption: Created AI Ignite (174/205 colleagues, 85% participation, scaled across Koch); nominated KT Change Champion Lead (2026)
 • Operation Automate 2026 Winner: Designed TRACE AI-assisted root-cause incident architecture (Problem Statement 2 winner)
 • High-Scale Distributed Systems: 50+ microservices (35M+ records) at Koch i360; 90M+ users across 70+ apps at Dell DAIS (-30% rollbacks, -60% latency via Redis)
