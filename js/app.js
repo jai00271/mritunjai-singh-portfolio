@@ -345,7 +345,7 @@ function initRecruiterActions() {
     copyPacketBtn.addEventListener('click', () => {
       const packetText = `
 MRITUNJAI PRATAP SINGH (JAI)
-Engineering Manager | Architecture Team Lead | .NET & Distributed Systems
+Engineering Manager | .NET, Distributed Systems & Enterprise AI
 -----------------------------------------------------------------
 📍 Location: Bengaluru, India
 📧 Email: jai00271@gmail.com
@@ -355,13 +355,13 @@ Engineering Manager | Architecture Team Lead | .NET & Distributed Systems
 🌐 Portfolio: https://jai00271.github.io/mritunjai-singh-portfolio/
 
 CAREER PROGRESSION (15+ YEARS):
-• 2022 – Present | Engineering Manager & Architecture Team Lead (i360) @ Koch Global Services (Promoted internally)
+• 2022 – Present | Engineering Manager (i360) @ Koch Global Services (Promoted internally)
 • 07/2019 – 2022 | Team Lead – Financial Services Management (FSM) @ Koch Global Services
 • 08/2015 – 06/2019 | Team Lead – Identity & Access Management (DAIS) @ Dell Technologies
 • 06/2011 – 02/2015 | Senior Software Engineer @ Odessa Technologies
 
 KEY CAREER HIGHLIGHTS:
-• People & Architecture Leadership: Player-coach EM for 6 engineers (95% on-time delivery, +15% velocity); Architecture Team Lead for i360; Functional Lead for Censai (Feb–May 2026)
+• People & Architecture Leadership: Player-coach EM for 6 engineers (95% on-time delivery, +15% velocity); leads i360 Architecture Team & platform governance; Functional Lead for Censai (Feb–May 2026)
 • Enterprise AI Adoption: Created AI Ignite (174/205 colleagues, 85% participation, scaled across Koch); selected from 300+ colleagues as KT Change Champion Lead (2026) representing business-wide AI initiatives at Koch's cross-business forum
 • Operation Automate 2026 Winner: Designed TRACE AI-assisted root-cause incident architecture (Problem Statement 2 winner)
 • High-Scale Distributed Systems: 50+ microservices (35M+ records) at Koch i360; 90M+ users across 70+ apps at Dell DAIS (-30% rollbacks, -60% latency via Redis)
@@ -369,7 +369,7 @@ KEY CAREER HIGHLIGHTS:
 • Certifications & Education: Certified Machine Learning Engineer (IISc), Scaler DSA (2021–2023), HackerRank Gold Medalist (2020), B.Tech CSE (SVCE Bengaluru)
 
 TARGET ROLES:
-• Engineering Manager | Senior Engineering Manager | Architecture Team Lead | Principal Backend / Distributed Systems Leader
+• Engineering Manager | Senior Engineering Manager | Principal Backend / Distributed Systems Leader
       `.trim();
 
       navigator.clipboard.writeText(packetText).then(() => {
