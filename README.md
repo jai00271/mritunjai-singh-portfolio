@@ -14,8 +14,7 @@ An elegant, dark-themed, high-performance web portfolio engineered specifically 
    - *Zero-Downtime Identity Federation & Dynamic Feature Flags for 90M Users (Dell DAIS)*
    - *50+ Microservices Voter/Consumer Analytics Pipeline (Koch i360, 35M+ Records)*
 5. **Interactive Skills Matrix**: Filterable across categories (Backend, Architecture, Cloud, Databases, Leadership, AI/Frontend) plus real-time live search.
-6. **AI Digital Twin Recruiter Assistant**: Interactive simulated AI assistant loaded with comprehensive career knowledge, responsive to custom recruiter inquiries and pre-configured prompt chips.
-7. **Print / PDF-Ready Mode**: Pre-configured ATS-compliant printable stylesheet for `Ctrl+P` or clicking "Print / PDF CV".
+6. **Print / PDF-Ready Mode**: Pre-configured ATS-compliant printable stylesheet for `Ctrl+P` or clicking "Print / PDF CV".
 
 ---
 

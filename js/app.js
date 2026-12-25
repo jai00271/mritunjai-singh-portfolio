@@ -161,7 +161,7 @@ function initScrollReveal() {
   }
 
   const targets = document.querySelectorAll(
-    '.section-header, .fast-track-box, .timeline-item, .case-study-card, .award-card, .digital-twin-wrapper, .edu-card, .contact-card-main, .channel-card, .skills-controls, .skills-grid'
+    '.section-header, .fast-track-box, .timeline-item, .case-study-card, .award-card, .edu-card, .contact-card-main, .channel-card, .skills-controls, .skills-grid'
   );
 
   targets.forEach(target => {
@@ -200,7 +200,7 @@ function initCardGlow() {
   if (!window.matchMedia('(pointer: fine)').matches) return;
 
   const glowCards = document.querySelectorAll(
-    '.hero-card, .experience-card, .case-study-card, .award-card, .fast-track-box, .channel-card, .digital-twin-wrapper'
+    '.hero-card, .experience-card, .case-study-card, .award-card, .fast-track-box, .channel-card'
   );
 
   glowCards.forEach(card => {

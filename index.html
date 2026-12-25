@@ -64,7 +64,6 @@
           <li><a href="#architecture" class="nav-link">Architecture</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
           <li><a href="#awards" class="nav-link">Awards</a></li>
-          <li><a href="#digital-twin" class="nav-link">Digital Twin</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
           <li class="mobile-only-item">
             <button id="mobilePrintBtn" class="btn btn-sm btn-gold" style="width: 100%; margin-top: 0.5rem;">
@@ -126,12 +125,6 @@
           <div class="hero-actions">
             <a href="#fast-track" class="btn btn-gold">
               ⚡ 60s Fast-Track
-            </a>
-            <a href="#digital-twin" class="btn btn-outline-gold">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-              </svg>
-              Ask AI Twin
             </a>
             <a href="https://www.linkedin.com/in/mpsinghdonet8yexp/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -1044,69 +1037,6 @@
     </div>
   </section>
 
-  <!-- Interactive AI Digital Twin Recruiter Assistant -->
-  <section id="digital-twin" class="section">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tag">Interactive AI Assistant</span>
-        <h2 class="section-title">Talk to Jai's Digital Twin</h2>
-        <p class="section-subtitle">
-          Recruiter Assistant powered by Jai's real career records, architectural decisions, and leadership experience. Click a question or type your own!
-        </p>
-      </div>
-
-      <div class="digital-twin-wrapper">
-        <div class="chat-header">
-          <div class="ai-meta">
-            <div class="ai-avatar">
-              <img src="assets/images/profile.jpg" alt="Jai Digital Twin Avatar" class="profile-photo-img">
-            </div>
-            <div>
-              <h3 style="font-size: 1.1rem; margin-bottom: 0.15rem;">Jai's AI Digital Twin</h3>
-              <p style="font-size: 0.78rem; color: var(--gold); margin-bottom: 0; font-family: var(--font-mono);">
-                ● Active • 14+ Years Knowledge Base Loaded
-              </p>
-            </div>
-          </div>
-          <button class="btn btn-sm btn-glass" onclick="document.getElementById('chatMessages').innerHTML = ''; initDigitalTwin(); showToast('Chat reset.');">
-            Reset Chat
-          </button>
-        </div>
-
-        <div class="chat-container" id="chatMessages" role="log" aria-live="polite">
-          <div class="chat-message bot">
-            <div class="message-bubble">
-              Hello! I am <strong>Jai's AI Digital Twin</strong>. I can answer any questions about my 14+ years in backend architecture (.NET Core, C#), high-scale systems (90M+ users at Dell, 50+ microservices at Koch), team leadership, or interview availability.<br><br>
-              Feel free to click any of the prompt chips below or type a question!
-            </div>
-          </div>
-        </div>
-
-        <!-- Prompt Suggestions -->
-        <div class="prompt-chips-wrapper">
-          <button class="prompt-chip">Why should our team hire Jai?</button>
-          <button class="prompt-chip">What scale of systems has he built?</button>
-          <button class="prompt-chip">Tell me about his experience at Dell and Koch.</button>
-          <button class="prompt-chip">What is his leadership and management style?</button>
-          <button class="prompt-chip">What are his key awards &amp; certifications?</button>
-          <button class="prompt-chip">How can I contact or schedule an interview with him?</button>
-        </div>
-
-        <!-- Chat Input Bar -->
-        <div class="chat-input-bar">
-          <input type="text" id="chatInput" placeholder="Ask anything about Jai's experience, architecture, or skills..." aria-label="Ask Jai's Digital Twin">
-          <button id="sendChatBtn" class="btn btn-gold" aria-label="Send message">
-            Send
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="22" y1="2" x2="11" y2="13"></line>
-              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-            </svg>
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Education, Languages & Interests -->
   <section id="education" class="section">
     <div class="container">
@@ -1251,6 +1181,5 @@
 
   <!-- Scripts -->
   <script src="js/app.js"></script>
-  <script src="js/digital-twin.js"></script>
 </body>
 </html>
