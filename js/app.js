@@ -362,7 +362,7 @@ CAREER PROGRESSION (15+ YEARS):
 
 KEY CAREER HIGHLIGHTS:
 • People & Architecture Leadership: Player-coach EM for 6 engineers (95% on-time delivery, +15% velocity); leads i360 Architecture Team & platform governance; Functional Lead for Censai (Feb–May 2026)
-• Enterprise AI Adoption: Created AI Ignite (174/205 colleagues, 85% participation, scaled across Koch); selected from 300+ colleagues as KT Change Champion Lead (2026) representing business-wide AI initiatives at Koch's cross-business forum
+• Enterprise AI Adoption: Conceived AI Ignite (21-day AI upskilling for ~300-person org, 85% participation, now scaling enterprise-wide across KT to 5,000+ employees — recognized with an executive merit bonus); selected from 300+ colleagues as KT Change Champion Lead (2026) representing business-wide AI initiatives at Koch's cross-business forum
 • Operation Automate 2026 Winner: Designed TRACE AI-assisted root-cause incident architecture (Problem Statement 2 winner)
 • High-Scale Distributed Systems: 50+ microservices (35M+ records) at Koch i360; 90M+ users across 70+ apps at Dell DAIS (-30% rollbacks, -60% latency via Redis)
 • Hiring & Automation: Closed 3 roles (30+ interviews, 100+ CVs); 80% accounting automation (Koch Automation Award 2021); TechFiesta Jury Award (2025)
