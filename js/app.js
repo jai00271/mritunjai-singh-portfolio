@@ -161,7 +161,7 @@ function initScrollReveal() {
   }
 
   const targets = document.querySelectorAll(
-    '.section-header, .fast-track-box, .timeline-item, .case-study-card, .award-card, .edu-card, .contact-card-main, .channel-card, .skills-controls, .skills-grid'
+    '.section-header, .fast-track-box, .career-ladder, .timeline-item, .case-study-card, .award-card, .edu-card, .contact-card-main, .channel-card, .skills-controls, .skills-grid'
   );
 
   targets.forEach(target => {
@@ -353,26 +353,31 @@ function initRecruiterActions() {
     copyPacketBtn.addEventListener('click', () => {
       const packetText = `
 MRITUNJAI PRATAP SINGH (JAI)
-Technical Manager & Principal Backend / Distributed Systems Engineer
+Engineering Manager | Architecture Team Lead | .NET & Distributed Systems
 -----------------------------------------------------------------
-📍 Location: Mahadevpura, Bengaluru, India
+📍 Location: Bengaluru, India
 📧 Email: jai00271@gmail.com
 📱 Phone: +91 8970995611
 🔗 LinkedIn: https://www.linkedin.com/in/mpsinghdonet8yexp/
 💻 GitHub: https://github.com/jai00271
+🌐 Portfolio: https://jai00271.github.io/mritunjai-singh-portfolio/
+
+CAREER PROGRESSION (15+ YEARS):
+• 2022 – Present | Engineering Manager & Architecture Team Lead (i360) @ Koch Global Services (Promoted internally)
+• 07/2019 – 2022 | Team Lead – Financial Services Management (FSM) @ Koch Global Services
+• 08/2015 – 06/2019 | Team Lead – Identity & Access Management (DAIS) @ Dell Technologies
+• 06/2011 – 02/2015 | Senior Software Engineer @ Odessa Technologies
 
 KEY CAREER HIGHLIGHTS:
-• 14+ Years in Enterprise Backend Engineering & Tech Leadership (.NET Core, C#, Microservices, Cloud)
-• Technical Manager at Koch Global Services: Led 5 engineers, 95% on-time delivery, 15% velocity boost
-• Scale at Dell (DAIS): Secured 90M+ user accounts across 70+ apps via SAML/OAuth & dynamic feature flags
-• Scale at Koch (i360): Architected 50+ microservices pipeline with RabbitMQ handling 35M+ voter records
-• Distributed Caching: Reduced API response latency by 60% with Redis caching architecture
-• Automation: Reduced manual accounting entry by 80% via REST APIs (Koch Automation Award 2021)
-• Certifications: Certified Machine Learning Engineer (IISc), HackerRank Gold Medalist Problem Solving
-• Education: B.Tech Computer Science, SVCE Bangalore (70%)
+• People & Architecture Leadership: Player-coach EM for 6 engineers (95% on-time delivery, +15% velocity); named Architecture Team Lead for i360 (Dec 2026); Functional Lead for Censai (Feb–May 2026)
+• Enterprise AI Adoption: Created AI Ignite (174/205 colleagues, 85% participation, scaled across Koch); nominated KT Change Champion Lead (2026)
+• Operation Automate 2026 Winner: Designed TRACE AI-assisted root-cause incident architecture (Problem Statement 2 winner)
+• High-Scale Distributed Systems: 50+ microservices (35M+ records) at Koch i360; 90M+ users across 70+ apps at Dell DAIS (-30% rollbacks, -60% latency via Redis)
+• Hiring & Automation: Closed 3 roles (30+ interviews, 100+ CVs); 80% accounting automation (Koch Automation Award 2021); TechFiesta Jury Award (2025)
+• Certifications & Education: Certified Machine Learning Engineer (IISc), Scaler DSA (2021–2023), HackerRank Gold Medalist (2020), B.Tech CSE (SVCE Bengaluru)
 
 TARGET ROLES:
-• Technical Manager | Engineering Manager | Lead Backend Architect | Principal Distributed Systems Engineer
+• Engineering Manager | Senior Engineering Manager | Architecture Team Lead | Principal Backend / Distributed Systems Leader
       `.trim();
 
       navigator.clipboard.writeText(packetText).then(() => {
@@ -399,7 +404,7 @@ function initToast() {
   }
 }
 
-window.showToast = function(message) {
+window.showToast = function (message) {
   const toast = document.getElementById('toastNotice');
   if (!toast) return;
 
@@ -412,7 +417,7 @@ window.showToast = function(message) {
   }, 3500);
 };
 
-window.copyToClipboard = function(text, label) {
+window.copyToClipboard = function (text, label) {
   navigator.clipboard.writeText(text).then(() => {
     showToast(`✓ Copied ${label} to clipboard!`);
   }).catch(() => {

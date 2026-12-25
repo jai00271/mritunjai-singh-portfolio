@@ -914,6 +914,108 @@ code, pre {
 }
 
 /* ==========================================================================
+   Career Progression Ladder Strip (At-a-Glance HR & Recruiter View)
+   ========================================================================== */
+.career-ladder {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr auto 1.25fr;
+  align-items: stretch;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, rgba(15, 18, 24, 0.92), rgba(20, 24, 33, 0.96));
+  border: 1px solid var(--gold-border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.ladder-step {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--gold-border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.3rem;
+  transition: all var(--transition-normal);
+}
+
+.ladder-step:hover {
+  border-color: var(--gold-border);
+  transform: translateY(-2px);
+}
+
+.ladder-step-current {
+  background: rgba(212, 175, 55, 0.07);
+  border-color: var(--gold);
+  box-shadow: 0 0 22px var(--gold-glow);
+}
+
+.ladder-year {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.ladder-promo-tag {
+  background: var(--gold-btn);
+  color: #07080a;
+  font-weight: 800;
+  font-size: 0.65rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.ladder-role {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+.ladder-org {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.ladder-scope {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--gold-light);
+  background: rgba(212, 175, 55, 0.08);
+  border: 1px solid var(--gold-border-subtle);
+  padding: 0.18rem 0.5rem;
+  border-radius: var(--radius-sm);
+  align-self: flex-start;
+}
+
+.ladder-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  font-size: 1.25rem;
+  font-weight: 700;
+  opacity: 0.75;
+}
+
+.ladder-arrow-promo {
+  color: var(--gold-warm);
+  opacity: 1;
+  font-size: 1.4rem;
+}
+
+/* ==========================================================================
    Experience Timeline (Matte Black with Burnished Gold Highlights)
    ========================================================================== */
 .timeline-container {
@@ -953,9 +1055,27 @@ code, pre {
   box-shadow: 0 0 16px var(--gold-glow);
   z-index: 2;
   font-weight: 800;
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   font-family: var(--font-heading);
   flex-shrink: 0;
+}
+
+.timeline-marker.marker-sub {
+  font-size: 0.92rem;
+  letter-spacing: -0.02em;
+}
+
+.timeline-marker.marker-sub-prior {
+  border-style: dashed;
+  background: rgba(20, 24, 32, 0.85);
+  color: var(--gold-light);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.1);
+}
+
+.company-line .badge-promo {
+  background: rgba(212, 175, 55, 0.12);
+  border-color: var(--gold-border);
+  color: var(--gold-light);
 }
 
 .experience-card {
@@ -1114,7 +1234,7 @@ code, pre {
    ========================================================================== */
 .arch-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.75rem;
 }
 
@@ -1624,6 +1744,18 @@ code, pre {
 }
 
 @media (max-width: 1024px) {
+  .career-ladder {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  .ladder-arrow {
+    transform: rotate(90deg);
+    font-size: 1rem;
+    padding: 0.1rem 0;
+  }
+  .ladder-arrow-promo {
+    transform: rotate(90deg);
+  }
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
@@ -2020,6 +2152,10 @@ code, pre {
     font-size: 0.72rem;
   }
 
+  .timeline-marker.marker-sub {
+    font-size: 0.62rem;
+  }
+
   .experience-card {
     padding: 1.15rem;
     border-radius: var(--radius-md);
@@ -2223,6 +2359,10 @@ code, pre {
     height: 24px;
     font-size: 0.6rem;
     border-radius: 6px;
+  }
+
+  .timeline-marker.marker-sub {
+    font-size: 0.52rem;
   }
 }
 
